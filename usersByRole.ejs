@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Users List</title>
+</head>
+<body>
+  <h2>All <%= role %>s</h2>
+  <ul>
+    <% users.forEach(user => { %>
+      <li><%= user.fullName %> — <%= user.email %></li>
+    <% }) %>
+  </ul>
+</body>
+</html>
